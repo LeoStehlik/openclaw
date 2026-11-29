@@ -1,0 +1,5 @@
+{"event": "tested_head", "sha": "c0a006079ad75c827d88b387b1b626bd159902cf"}
+{"event": "native_exec_command_running", "handle": "44246"}
+{"event": "sessions_yield_returned", "status": "yielded", "handle": "44246"}
+{"event": "gateway_steering_rejected", "utc": "2026-11-29T15:31:27.681+00:00", "error": "codex app-server steering queue admission sealed"}
+{"event": "user_status_replies_before_exit", "count": 0, "assertionDeadlineSeconds": 19}

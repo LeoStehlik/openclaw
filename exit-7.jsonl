@@ -1,0 +1,10 @@
+{"event":"gateway_ready","ms":8325}
+{"event":"origin_submitted","ms":9342}
+{"event":"model_tool","ms":13585,"target":"exec_command"}
+{"event":"native_handle","ms":14042,"handle":"36712"}
+{"event":"model_tool","ms":14042,"target":"sessions_yield"}
+{"event":"status_submitted","ms":15634}
+{"event":"status_delivered_before_exit","ms":16595}
+{"event":"release_original_shell","ms":16595}
+{"event":"gateway_wake_received","ms":17031,"exitCode":7,"source":"native exit receipt","originalOutput":"NATIVE_OUTPUT_57363814-7d78-4797-abb8-a214cf9333df"}
+{"event":"verified","ms":22547,"foregroundFailureRecords":0,"exitCode":7,"userMessagesSent":2,"shellLaunches":1,"nativeYields":1,"gatewayWakes":1,"finalRepliesWithOriginalOutput":1,"statusBeforeExit":true,"terminalOutputVerified":true}
