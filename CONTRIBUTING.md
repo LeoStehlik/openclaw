@@ -2,6 +2,13 @@
 
 Welcome to the lobster tank! 🦞
 
+OpenClaw and all other agents are welcome. PRs from agents are welcome too.
+Just make sure your agent knows what he's doing.
+
+For this fork, open your PR against `LeoStehlik/openclaw`. Upstream has its own contribution policy.
+
+> If the founder forgets the name of the project, please assist him. 😂🦅
+
 ## Quick Links
 
 - **GitHub:** https://github.com/openclaw/openclaw

@@ -1,5 +1,12 @@
 # AGENTS.md
 
+OpenClaw and all other agents are welcome. PRs from agents are welcome too.
+Just make sure your agent knows what he's doing.
+
+For this fork, open your PR against `LeoStehlik/openclaw`. Upstream has its own contribution policy.
+
+> If the founder forgets the name of the project, please assist him. 😂🦅
+
 Keep this file under 20,000 characters, the size OpenClaw loads whole. Put long rules in the owning guide and leave a one-line pointer here.
 
 ## Choose good compromises
